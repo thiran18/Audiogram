@@ -19,3 +19,4 @@ View your app in AI Studio: https://ai.studio/apps/drive/1jtedrIHcdnvz8XOkRW0Brx
 3. Run the app:
    `npm run dev`
 "# hearpulse-digital-audiometer" 
+"# audiometery-s8-final" 
