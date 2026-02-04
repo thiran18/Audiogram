@@ -1,0 +1,7 @@
+{
+  "name": "HearPulse: Digital Audiometer",
+  "description": "A mobile-first pure-tone audiometry application designed for rapid hearing screening in schools and remote clinics. It features interactive testing, automated audiogram generation, and AI-powered analysis of hearing profiles.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
